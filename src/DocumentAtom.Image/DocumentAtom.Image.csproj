@@ -54,7 +54,7 @@
 		<PackageReference Include="DocumentAtom" Version="1.0.21" />
 		<PackageReference Include="DocumentAtom.Ocr" Version="1.0.23" />
 		<PackageReference Include="SerializableDataTable" Version="1.0.1" />
-		<PackageReference Include="SixLabors.ImageSharp" Version="3.1.7" />
+		<PackageReference Include="SixLabors.ImageSharp" Version="3.1.11" />
 		<PackageReference Include="Tesseract" Version="5.2.0" />
 	</ItemGroup>
 
